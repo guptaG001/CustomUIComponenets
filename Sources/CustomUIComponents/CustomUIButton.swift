@@ -5,6 +5,7 @@
 //  Created by Ankit Gupta on 30/12/26.
 //
 
+import SwiftUI
 
 /// Represents the visual theme for CustomUIButton.
 /// - primary: Use the accent color.
